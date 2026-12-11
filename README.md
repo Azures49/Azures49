@@ -32,7 +32,3 @@
 ## 📫 Связаться со мной
 
 [![Telegram](https://img.shields.io/badge/Telegram-@Sergey_Rassamakhin-26A5E4?style=flat&logo=telegram)](https://t.me/Sergey_Rassamakhin)
-
----
-
-> “Код — это поэзия, а GitHub — галерея” 🖌️
